@@ -149,7 +149,16 @@ namespace Altinn.Dan.Plugin.Nsg
             }
             else
             {
-                var errorResponse = JsonConvert.DeserializeObject<NSGErrorModel>(await response.Content.ReadAsStringAsync());
+                NSGErrorModel errorResponse = null;
+                try
+                {
+                    errorResponse = JsonConvert.DeserializeObject<NSGErrorModel>(await response.Content.ReadAsStringAsync());
+                }
+                catch (JsonException ex)
+                {
+                    _logger.LogWarning(ex, "Non-JSON error response from Iceland for Notation {Notation}, status {Status}",
+                        organisationNumber, (int)response.StatusCode);
+                }
 
                 if (errorResponse == null)
                 {
