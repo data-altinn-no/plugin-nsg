@@ -12,9 +12,9 @@
     <PackageReference Include="IdentityModel" Version="7.0.0" />
     <PackageReference Include="Microsoft.Azure.Functions.Worker.Sdk" Version="2.1.0" OutputItemType="Analyzer" />
     <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Http" Version="3.3.0" />
-    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.16" />
-    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.16" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
     <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.25.0" />
   </ItemGroup>
   <ItemGroup>
