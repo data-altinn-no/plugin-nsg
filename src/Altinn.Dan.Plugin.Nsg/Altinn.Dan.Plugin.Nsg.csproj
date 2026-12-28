@@ -15,7 +15,7 @@
     <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
-    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.25.0" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.26.0" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Altinn.Dan.Plugin.Nsg.Test" />
